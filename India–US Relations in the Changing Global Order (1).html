@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>India–US Relations in the Changing Global Order</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10213f;--paper:#f4f6fb;--surface:#ffffff;--muted:#53607a;--line:#d5dbe8;--saffron:#e08a12;--teal:#17775a;--red:#b3402f;
+--head:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;--body:'Source Serif 4',Georgia,serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e9eefb;--paper:#0d1426;--surface:#152038;--muted:#a3afc9;--line:#2a385a;--saffron:#f2a33a;--teal:#43c29a;--red:#ef7a66}}
+:root[data-theme="dark"]{--ink:#e9eefb;--paper:#0d1426;--surface:#152038;--muted:#a3afc9;--line:#2a385a;--saffron:#f2a33a;--teal:#43c29a;--red:#ef7a66}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.nav b{font-family:var(--head);font-size:1rem}
+.nav nav{display:flex;gap:18px;font:600 .9rem var(--head);overflow-x:auto}
+.nav nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+.nav nav a:hover{color:var(--ink)}
+#theme{font:600 .85rem var(--head);background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:5px 12px;cursor:pointer}
+.hero{padding:64px 0 36px}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;letter-spacing:-.02em;max-width:15ch}
+.hero h1 span{display:block;color:var(--muted);font-weight:500}
+.hero p.lede{max-width:60ch;color:var(--muted);margin:22px 0 0;font-size:1.15rem}
+.stripe{height:6px;display:flex;margin-top:34px}.stripe i{flex:1}.stripe i:nth-child(1){background:var(--saffron)}.stripe i:nth-child(2){background:var(--line)}.stripe i:nth-child(3){background:var(--teal)}
+.tl{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:30px}
+.tl h2{font-size:1.2rem}
+.tl .sub{color:var(--muted);font-size:.9rem;margin:4px 0 12px}
+#chart{width:100%;height:auto;display:block;overflow:visible}
+#chart .dot{cursor:pointer}
+#chart .dot:focus-visible{outline:none;stroke:var(--saffron);stroke-width:4}
+#detail{border-top:1px solid var(--line);margin-top:10px;padding-top:16px;display:grid;grid-template-columns:110px 1fr;gap:6px 20px;min-height:120px}
+#detail .yr{font:800 2.2rem var(--head)}
+#detail h3{font-size:1.25rem}
+#detail p{margin:6px 0 0;color:var(--muted)}
+.ctrl{display:flex;gap:8px;margin-top:12px}
+.ctrl button{font:600 .85rem var(--head);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 14px;cursor:pointer}
+section{padding:60px 0}
+section h2.t{font-size:clamp(1.8rem,4vw,2.7rem);max-width:20ch;margin-bottom:12px}
+section .intro{max-width:62ch;color:var(--muted);margin:0 0 28px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0}
+.tabs button{font:600 .95rem var(--head);padding:10px 16px;border:1px solid var(--line);border-bottom:none;border-radius:8px 8px 0 0;background:var(--paper);color:var(--muted);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--surface);color:var(--ink);box-shadow:inset 0 3px 0 var(--saffron)}
+.panel{background:var(--surface);border:1px solid var(--line);padding:28px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.panel h3{font-size:1.6rem;margin-bottom:10px}
+.panel p{margin:0 0 12px}
+.panel ul{margin:0;padding:0;list-style:none;border-left:3px solid var(--teal);padding-left:18px}
+.panel li{margin-bottom:12px;font-size:.98rem}
+.panel li b{font-family:var(--head);display:block}
+.tag{display:inline-block;font:600 .8rem var(--head);border:1px solid var(--line);border-radius:20px;padding:2px 10px;margin:0 6px 6px 0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.bars{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.bar{margin:14px 0}.bar div.l{display:flex;justify-content:space-between;font:600 .9rem var(--head)}
+.bar .tr{height:16px;background:var(--paper);border-radius:3px;margin-top:5px;overflow:hidden}
+.bar .fl{height:100%;width:0;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.bars small{color:var(--muted);display:block;margin-top:10px;font-size:.82rem;line-height:1.4}
+.hedge{list-style:none;margin:0;padding:0}
+.hedge li{padding:14px 0;border-bottom:1px solid var(--line)}
+.hedge li:first-child{padding-top:0}
+.hedge b{font-family:var(--head);display:block}
+.hedge span{color:var(--muted);font-size:.97rem}
+.paths{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.paths button{font:600 .95rem var(--head);padding:10px 18px;border-radius:30px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.paths button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#path{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+#path h3{font-size:1.5rem;margin-bottom:8px}
+#path h4{font:700 1rem var(--head);margin:0 0 6px}
+#path ul{margin:0;padding-left:18px}#path li{margin-bottom:6px}
+.sources li{margin-bottom:8px;font-size:.95rem}
+.note{border-left:3px solid var(--saffron);padding:4px 0 4px 16px;color:var(--muted);max-width:70ch;font-size:.95rem}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.panel,.split,#path{grid-template-columns:1fr}#detail{grid-template-columns:1fr}.nav nav{display:none}.hero{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar .fl{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><b>India–US Relations</b>
+<nav aria-label="Sections"><a href="#story">Timeline</a><a href="#pillars">Pillars</a><a href="#order">Changing order</a><a href="#ahead">What next</a><a href="#sources">Sources</a></nav>
+<button id="theme" type="button" aria-label="Toggle colour theme">Theme</button></div></header>
+
+<main>
+<div class="wrap hero" id="story">
+<h1>India–US Relations <span>in the Changing Global Order</span></h1>
+<p class="lede">Two large democracies, a quarter-century of growing trust, and a year in which tariffs tested it. This page follows how the partnership was built, where it is strained, and why neither side can easily walk away.</p>
+<div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="tl">
+<h2>How warm has the relationship been?</h2>
+<p class="sub">An editorial reading, not a measured index. Select any point, or use the buttons, to read what happened.</p>
+<svg id="chart" viewBox="0 0 900 230" role="group" aria-label="Timeline of India–US relations"></svg>
+<div id="detail" aria-live="polite"></div>
+<div class="ctrl"><button id="prev" type="button">Earlier</button><button id="next" type="button">Later</button></div>
+</div>
+</div>
+
+<section id="pillars"><div class="wrap">
+<h2 class="t">Six pillars hold the partnership up</h2>
+<p class="intro">Some pillars are institutional and deep. Others are newer, and more exposed to politics in either capital.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel"></div>
+</div></section>
+
+<section id="order"><div class="wrap">
+<h2 class="t">India is aligned with many, allied with none</h2>
+<p class="intro">Delhi’s long-standing approach is strategic autonomy. In a fragmenting order that now looks less like neutrality and more like deliberate hedging.</p>
+<div class="split">
+<div class="bars" id="bars">
+<h3 style="font-size:1.15rem">Goods trade with India, 2025</h3>
+<div class="bar"><div class="l"><span>United States</span><span>$129.2bn</span></div><div class="tr"><div class="fl" data-w="100" style="background:var(--saffron)"></div></div></div>
+<div class="bar"><div class="l"><span>China</span><span>$127.7bn</span></div><div class="tr"><div class="fl" data-w="98.8" style="background:var(--teal)"></div></div></div>
+<small>US government trade data as reported by Al Jazeera, February 2026. The US was India’s largest trading partner by a narrow margin.</small>
+</div>
+<ul class="hedge">
+<li><b>Europe</b><span>India concluded a trade deal with the European Union in January 2026, expected to cut or remove tariffs on most traded goods by value.</span></li>
+<li><b>Russia</b><span>Russian oil was the flashpoint of 2025. Washington said the February deal included an Indian pledge to stop buying it; Delhi did not publicly confirm that.</span></li>
+<li><b>China</b><span>Trade with China is almost as large as with the US, even as border mistrust persists.</span></li>
+<li><b>The Quad</b><span>The US, Japan, Australia and India grouping remains the main security forum tying Delhi to Indo-Pacific partners.</span></li>
+</ul>
+</div>
+</div></section>
+
+<section id="ahead"><div class="wrap">
+<h2 class="t">Three ways the next few years could go</h2>
+<p class="intro">These are plausible pathways, not forecasts. Choose one to see what would need to be true.</p>
+<div class="paths" id="paths"></div>
+<div id="path"></div>
+</div></section>
+
+<section id="sources"><div class="wrap">
+<p class="note">Trade-policy details have changed quickly. This page reflects reporting available as of 3 December 2026; check official sources before relying on any tariff rate.</p>
+<h2 style="font-size:1.4rem;margin:26px 0 12px">Sources</h2>
+<ul class="sources">
+<li>White House, <i>Fact Sheet: The United States and India Announce Historic Trade Deal</i> and <i>United States–India Joint Statement</i>, February 2026.</li>
+<li>Al Jazeera, “Modi, Trump announce India–US ‘trade deal’: What we know and what we don’t”, 3 February 2026.</li>
+<li>NPR, “U.S.–India trade deal improves relations, but strain still shows”, 8 February 2026.</li>
+<li>BBC/RTÉ, “US cuts India tariffs, India to stop buying Russian oil”, 2 February 2026.</li>
+<li>Business Standard, “India–US trade deal: Why talks are back on table amid fresh tariff threat”, 27 November 2026.</li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap">An explainer on India–US relations. Not official advice or an official publication.</div></footer>
+
+<script>
+const EV=[
+{y:2000,w:60,t:"A reset begins",d:"President Clinton’s visit to India, the first by a US president in over two decades, ended years of post-Cold War distance and nuclear-test sanctions."},
+{y:2005,w:78,t:"Civil nuclear initiative",d:"A joint statement opened the way to civil nuclear cooperation, treating India as a responsible nuclear power despite staying outside the NPT."},
+{y:2008,w:92,t:"Nuclear deal completed",d:"The 123 Agreement and an NSG waiver ended India’s nuclear isolation. Many see it as the high point of political trust."},
+{y:2016,w:84,t:"Major Defense Partner",d:"The US designated India a Major Defense Partner and the two signed the logistics agreement LEMOA. Later foundational pacts followed in 2018 and 2020."},
+{y:2023,w:88,t:"Technology and state visit",d:"The iCET initiative linked cooperation on chips, AI and defence industry, and Prime Minister Modi made a state visit to Washington."},
+{y:2025,w:34,t:"Tariff shock",d:"After a February pledge to reach $500 billion in trade by 2030, tariffs on Indian goods rose to 50%, including a 25% penalty tied to Russian oil purchases. Relations fell to a low."},
+{y:2026,w:62,t:"Deal, court ruling, new threats",d:"A February deal cut the rate to 18%. Days later the US Supreme Court struck down reciprocal tariffs, and Washington turned to Section 301. In November it proposed up to 25% on India, or 17% if a deal is finalised. India says the agreement is settled but unsigned."}
+];
+const svg=document.getElementById('chart'),det=document.getElementById('detail');let cur=EV.length-1;
+const X=i=>50+i*(800/(EV.length-1)),Y=w=>200-w*1.8;
+function draw(){
+ let path=EV.map((e,i)=>(i?'L':'M')+X(i)+' '+Y(e.w)).join(' ');
+ let h='<line x1="40" x2="860" y1="'+Y(50)+'" y2="'+Y(50)+'" stroke="var(--line)" stroke-dasharray="4 5"/><text x="860" y="'+(Y(50)-6)+'" text-anchor="end" font-size="12" fill="var(--muted)" font-family="sans-serif">neutral</text>';
+ h+='<path d="'+path+'" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>';
+ EV.forEach((e,i)=>{const a=i===cur,c=e.w<50?'var(--red)':'var(--teal)';
+  h+='<g class="dot" tabindex="0" role="button" aria-label="'+e.y+': '+e.t+'" data-i="'+i+'"><circle cx="'+X(i)+'" cy="'+Y(e.w)+'" r="'+(a?13:8)+'" fill="'+(a?'var(--saffron)':c)+'" stroke="var(--surface)" stroke-width="3"/><text x="'+X(i)+'" y="224" text-anchor="middle" font-size="14" font-weight="700" fill="'+(a?'var(--ink)':'var(--muted)')+'" font-family="sans-serif">'+e.y+'</text></g>';});
+ svg.innerHTML=h;
+ const e=EV[cur];det.innerHTML='<div class="yr">'+e.y+'</div><div><h3>'+e.t+'</h3><p>'+e.d+'</p></div>';
+}
+function go(i){cur=Math.max(0,Math.min(EV.length-1,i));draw();}
+svg.addEventListener('click',ev=>{const g=ev.target.closest('.dot');if(g)go(+g.dataset.i)});
+svg.addEventListener('keydown',ev=>{const g=ev.target.closest('.dot');if(g&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();go(+g.dataset.i);svg.querySelector('[data-i="'+cur+'"]').focus()}});
+document.getElementById('prev').onclick=()=>go(cur-1);document.getElementById('next').onclick=()=>go(cur+1);draw();
+
+const P=[
+{k:"Trade",h:"Large, lopsided and unsettled",p:["The US is India’s largest goods-trade partner. India sells textiles, pharmaceuticals, gems and electronics; the US presses for access for farm goods and industrial products.","The February 2026 deal was meant to settle terms, but court rulings and new Section 301 investigations keep moving the numbers."],s:[["Goal","$500bn bilateral trade by 2030, agreed in 2025"],["Sensitive point","Farm tariffs are politically hard for any Indian government"],["Open question","Final signing and the rate India will face"]]},
+{k:"Defence",h:"From buyer–seller to co-producer",p:["India has moved from near-zero US arms purchases to major platforms, and signed the foundational agreements that let the two militaries share logistics, communications and mapping data.","The next stage is joint production and technology transfer, such as work on jet engines."],s:[["Status","Major Defense Partner since 2016"],["Agreements","LEMOA, COMCASA, BECA"],["Exercises","Malabar and other joint drills"]]},
+{k:"Technology",h:"Chips, AI and supply chains",p:["Washington sees India as a trusted site for electronics and semiconductor supply chains outside China. India wants investment and advanced technology.","iCET, launched in 2023, gave this cooperation a formal channel across government and industry."],s:[["Focus","Semiconductors, AI, space, telecom"],["Risk","Export controls and visa rules can change quickly"],["Upside","Diversified supply chains"]]},
+{k:"Energy",h:"Oil is the sharpest friction",p:["India’s purchases of discounted Russian crude triggered a penalty tariff in 2025. The February deal reportedly eased that, though India has not confirmed a pledge.","The US also wants to sell India more crude oil and gas, and civil nuclear cooperation remains an unfinished chapter."],s:[["Flashpoint","Russian oil purchases"],["US offer","LNG and crude supply"],["India’s priority","Affordable, secure energy"]]},
+{k:"People",h:"The human bridge",p:["Indian Americans are among the most prominent immigrant communities in the US, and Indian students form one of the largest international groups at American universities.","This bridge is also exposed: changes to visa policy affect families, companies and universities on both sides."],s:[["Strength","Diaspora, students, skilled workers"],["Exposure","Visa fees and immigration rules"],["Effect","Shapes public opinion in both countries"]]},
+{k:"Indo-Pacific",h:"A shared concern about China",p:["Both capitals worry about a dominant China. The Quad is the visible expression of that, alongside maritime cooperation and information sharing.","Yet India avoids anything resembling a treaty alliance and wants room to manage its own border and trade with Beijing."],s:[["Forum","The Quad"],["Shared aim","A free and open Indo-Pacific"],["Limit","India’s strategic autonomy"]]}];
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+P.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.role='tab';b.textContent=x.k;b.onclick=()=>pick(i);tabs.appendChild(b)});
+function pick(i){[...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));const x=P[i];
+ panel.innerHTML='<div><h3>'+x.h+'</h3>'+x.p.map(t=>'<p>'+t+'</p>').join('')+'</div><ul>'+x.s.map(s=>'<li><b>'+s[0]+'</b>'+s[1]+'</li>').join('')+'</ul>';}
+pick(0);
+
+const S=[
+{n:"Managed partnership",h:"Trade is signed, trust slowly rebuilds",need:["A signed trade agreement with a stable tariff rate","Russian oil dispute kept quiet","Steady defence and technology projects"],risk:["Courts or Congress reopen tariff terms","Farm-sector backlash in India"]},
+{n:"Transactional drift",h:"Cooperation continues, but case by case",need:["Tariff threats remain a bargaining tool","India deepens ties with the EU and others","Security work continues without new big commitments"],risk:["Each dispute spills into defence and technology","Public opinion in India cools toward Washington"]},
+{n:"Strategic convergence",h:"China concerns pull the two closer",need:["A sharper border or maritime crisis with China","Joint production of major defence systems","Resilient chips and electronics supply chains"],risk:["India still resists alliance-style commitments","Domestic politics in either country intervene"]}];
+const pw=document.getElementById('paths'),pd=document.getElementById('path');
+S.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.textContent=x.n;b.onclick=()=>sp(i);pw.appendChild(b)});
+function sp(i){[...pw.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const x=S[i];
+ pd.innerHTML='<div><h3>'+x.h+'</h3><h4>What would need to be true</h4><ul>'+x.need.map(t=>'<li>'+t+'</li>').join('')+'</ul></div><div><h4>What could derail it</h4><ul>'+x.risk.map(t=>'<li>'+t+'</li>').join('')+'</ul></div>';}
+sp(0);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fl').forEach(f=>f.style.width=f.dataset.w+'%');io.disconnect()}}),{threshold:.4});
+io.observe(document.getElementById('bars'));
+
+const th=document.getElementById('theme'),r=document.documentElement;
+th.onclick=()=>{const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'};
+</script>
+</body>
+</html>
